@@ -1,0 +1,27 @@
+# Go build and test outputs
+*.test
+*.exe
+coverage.out
+*.coverprofile
+*.prof
+
+# Native build outputs
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Local Go workspace
+go.work
+go.work.sum
+
+# Build directories
+/build/
+/dist/
+
+# Local editor and OS files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
